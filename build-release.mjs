@@ -156,6 +156,11 @@ edit(blogPage, '<PostPage page={page}>', '{page.currentPage === 1 && <GitHubHeat
 const contributionSnapshot = JSON.parse(readFileSync('blog-visual/github-contributions.json', 'utf8'));
 const contributionCalendar = await loadContributionCalendar(contributionSnapshot);
 write('src/data/github-contributions.json', JSON.stringify(contributionCalendar));
+edit(
+  'src/components/molecules/Pagination.astro',
+  'const getPageUrl = (p: number) => (p === 1 ? "/" : `/${p}/`);',
+  'const getPageUrl = (p: number) => (p === 1 ? "/blog/" : `/blog/${p}/`);',
+);
 rmSync(join(theme,originalPage));
 edit('src/integration/index.ts','sitemap({','sitemap({\n          customPages: ["https://www.ymhzone.xyz/"],');
 
@@ -231,6 +236,29 @@ required.push(...figures.map(filename => join(figureDirectory, filename)));
 for(const file of required)if(!existsSync(join(dist,file)))throw Error('Missing published route: '+file);
 if(existsSync(join(dist,'politics'))||existsSync(join(dist,'assets/politics')))throw Error('Politics route unexpectedly restored');
 const blogIndex = read('dist/blog/index.html');
+
+const blogPagePath = page => page === 1 ? '/blog/' : '/blog/' + page + '/';
+const jumpButton = html => html.match(/<button\b[^>]*\bdata-static-page-jump\b[^>]*>/)?.[0] ?? '';
+const pageCount = Number(jumpButton(blogIndex).match(/\bdata-total="(\d+)"/)?.[1]);
+if (!Number.isInteger(pageCount) || pageCount < 1) throw Error('Missing blog pagination');
+for (let page = 1; page <= pageCount; page++) {
+  const path = blogPagePath(page);
+  const html = read('dist' + path + 'index.html');
+  const jump = jumpButton(html);
+  if (!jump.includes('data-current="' + page + '"') ||
+      !jump.includes('data-href-first="/blog/"') ||
+      !jump.includes('data-href-template="/blog/{page}/"')) {
+    throw Error('Invalid blog pagination jump on ' + path);
+  }
+  const links = [...html.matchAll(/<a\b[^>]*\bm3-blog-pagination__(?:arrow|num)\b[^>]*>/g)]
+    .map(([tag]) => tag.match(/\bhref="([^"]+)"/)?.[1]);
+  const neighbors = [page - 1, page + 1].filter(number => number >= 1 && number <= pageCount);
+  if (links.some(href => !href || !/^\/blog\/(?:\d+\/)?$/.test(href) ||
+      !existsSync(join(dist, href.slice(1), 'index.html'))) ||
+      neighbors.some(number => !links.includes(blogPagePath(number)))) {
+    throw Error('Invalid blog pagination links on ' + path);
+  }
+}
 if (!blogIndex.includes('Fisheries')) throw Error('Blog content not applied');
 if (!blogIndex.includes('class="ymhz-wordmark"') || !blogIndex.includes('領域展開') ||
     !blogIndex.includes('/assets/portal/gojo.webp')) {
