@@ -28,6 +28,13 @@ export function authorizeRequest({ app, authenticate, forward, sessionScript, au
       }
       return respond(404, '页面不存在');
     }
+    // These routes serve Vercel Analytics and carry no member content.
+    if (app === 'blog' && (
+      (url.pathname === '/_vercel/insights/script.js' && ['GET', 'HEAD'].includes(request.method)) ||
+      (url.pathname === '/_vercel/insights/view' && request.method === 'POST')
+    )) {
+      return forward(new Headers());
+    }
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return respond(405, null, { Allow: 'GET, HEAD' });
     }

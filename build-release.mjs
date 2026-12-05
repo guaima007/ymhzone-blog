@@ -146,6 +146,24 @@ write('src/data/devices.ts','import type {DeviceItem} from "@/types/devicesConfi
 const devices='src/config/devicesConfig.ts', dc=read(devices);
 write(devices,dc.replace(/categories: \[[\s\S]*?\n\t\],/,'categories: '+JSON.stringify(categories.map(([label,key])=>({label,key})))+','));
 
+const blogAnalytics = String.raw`
+<script is:inline>
+  window.va = window.va || function (...args) {
+    (window.vaq = window.vaq || []).push(args);
+  };
+  window.va('beforeSend', event => {
+    const url = new URL(event.url, window.location.origin);
+    if (event.type !== 'pageview' || !/^\/(?:blog|posts|archive)(?:\/|$)/.test(url.pathname)) {
+      return null;
+    }
+    url.search = '';
+    url.hash = '';
+    return { ...event, url: url.href };
+  });
+</script>
+<script is:inline defer src="/_vercel/insights/script.js"></script>`;
+edit('src/layouts/Layout.astro', '</head>', blogAnalytics + '\n</head>');
+
 const originalPage='src/pages/[...page].astro', blogPage='src/pages/blog/[...page].astro';
 write(blogPage,read(originalPage)
   .replace('"../layouts/MainGridLayout.astro"','"@layouts/MainGridLayout.astro"')

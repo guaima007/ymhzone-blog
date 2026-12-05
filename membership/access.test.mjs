@@ -61,6 +61,21 @@ test('only the main site exposes the exact public cursor asset before sign-in', 
   assert.equal((await gateway('math')(new Request(math + cursor))).status, 401);
 });
 
+test('only the blog analytics script and page-view endpoint bypass authentication', async () => {
+  const script = '/_vercel/insights/script.js';
+  const view = '/_vercel/insights/view';
+  const handle = gateway('blog');
+  assert.equal((await handle(new Request(blog + script))).status, 200);
+  assert.equal((await handle(new Request(blog + script, { method: 'HEAD' }))).status, 200);
+  assert.equal((await handle(new Request(blog + view, { method: 'POST' }))).status, 200);
+  assert.equal((await handle(new Request(blog + view))).status, 401);
+  assert.equal((await handle(new Request(blog + script, { method: 'POST' }))).status, 405);
+  assert.equal((await handle(new Request(blog + '/_vercel/insights/event', { method: 'POST' }))).status, 405);
+  assert.equal((await handle(new Request(blog + view + '/', { method: 'POST' }))).status, 405);
+  assert.equal((await gateway('math')(new Request(math + script))).status, 401);
+  assert.equal((await gateway('math')(new Request(math + view, { method: 'POST' }))).status, 405);
+});
+
 test('owners alone can access 828 pages and direct assets', async () => {
   const routes = ['/828', '/828/', '/828/catalog.json', '/828/export-pdf.js',
     '/828/vendor/pdf.min.mjs', '/%38%32%38/index.html', '//828/catalog.json'];
