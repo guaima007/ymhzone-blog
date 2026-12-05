@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="550" viewBox="0 0 1020 550" role="img" aria-label="串联稳压电路，调整管的集电极接滤波电容正端，发射极接负载"><rect width="1020" height="550" rx="12" fill="#fafbf8"/><text x="36" y="45" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="29" fill="#223341" text-anchor="start">串联稳压电路</text>
+<text x="36" y="75" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#566774" text-anchor="start">桥式整流 · 电容滤波 · 串联调整</text>
+<path d="M466 120h129" fill="none" stroke="#a94422" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="457" y="125" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="21" fill="#a94422" text-anchor="end">+</text>
+<text x="609" y="125" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="21" fill="#a94422" text-anchor="start">−</text>
+<text x="532" y="102" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="21" fill="#a94422" text-anchor="middle">UＣＥ₁ = U₁ − Uₒ</text>
+<rect x="42" y="213" width="96" height="100" rx="2" fill="#f1f6f7" stroke="#223341" stroke-width="2.6"/>
+<text x="90" y="256" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="middle">桥式</text>
+<text x="90" y="281" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="middle">整流</text>
+<text x="31" y="248" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">~</text>
+<text x="31" y="293" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">~</text>
+<path d="M12 242h30 M12 287h30 M138 234h22v-70h335 M138 292h22v125h815" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143" y="224" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="15" fill="#223341" text-anchor="start">+</text>
+<text x="144" y="310" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="15" fill="#223341" text-anchor="start">−</text>
+<text x="15" y="338" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">U₂ = 20 V</text>
+<text x="15" y="360" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="14" fill="#223341" text-anchor="start">（有效值）</text>
+<path d="M209 164v112 M193 276h32 M193 285h32 M209 285v132" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="225" y="264" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="16" fill="#223341" text-anchor="start">+</text>
+<text x="226" y="302" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">C</text>
+<text x="188" y="143" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#066b6c" text-anchor="start">U₁</text>
+<circle cx="209" cy="164" r="4" fill="#223341"/>
+<path d="M288 164v46 M288 231v88 M288 360v57" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M277 231 L288 211 L299 231 Z M275 214 l4 -4 h18 l4 -4" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="281" y="319" width="14" height="41" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="306" y="345.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₆</text>
+<text x="312" y="229" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">VD₁</text>
+<circle cx="288" cy="164" r="4" fill="#223341"/>
+<path d="M390 164v33 M390 232v13l-18 16 M369 250v43 M369 272h-81 M372 282l18 15v46h122" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="374,257 385,253 380,264" fill="#223341"/>
+<rect x="383" y="197" width="14" height="35" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="408" y="220.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₅</text>
+<circle cx="390" cy="164" r="4" fill="#223341"/>
+<circle cx="288" cy="272" r="4" fill="#223341"/>
+<text x="400" y="279" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">VT₂</text>
+<path d="M495 164l26 24 M510 191h49 M548 188l27 -24h400 M535 191v152" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="572,166 564,181 558,174" fill="#223341"/>
+<circle cx="535" cy="343" r="4" fill="#223341"/>
+<path d="M512 343h23" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="505" y="151" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#066b6c" text-anchor="start">C</text>
+<text x="562" y="151" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#066b6c" text-anchor="start">E</text>
+<text x="552" y="213" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="15" fill="#223341" text-anchor="start">B</text>
+<text x="490" y="227" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#223341" text-anchor="start">VT₁</text>
+<path d="M535 343l95 -50v100z" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="351" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="21" fill="#223341" text-anchor="start">A</text>
+<text x="610" y="324" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="19" fill="#223341" text-anchor="start">−</text>
+<text x="610" y="379" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">+</text>
+<path d="M630 317h79 q7 -15 14 0h116 M630 368h86" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="846,317 832,311 832,323" fill="#223341"/>
+<text x="643" y="308" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">a</text>
+<text x="643" y="360" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">b</text>
+<path d="M716 164v35 M716 244v133 M716 398v19" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="709" y="199" width="14" height="45" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="734" y="227.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₄</text>
+<path d="M705 398 L716 378 L727 398 Z M703 381 l4 -4 h18 l4 -4" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="716" cy="164" r="4" fill="#223341"/>
+<circle cx="716" cy="368" r="4" fill="#223341"/>
+<text x="730" y="399" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="17" fill="#223341" text-anchor="start">6 V</text>
+<path d="M853 164v32 M853 244v45 M853 344v17 M853 400v17" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="846" y="196" width="14" height="48" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="871" y="226" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₁</text>
+<rect x="846" y="289" width="14" height="55" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="871" y="322.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₂</text>
+<rect x="846" y="361" width="14" height="39" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="871" y="386.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₃</text>
+<circle cx="853" cy="164" r="4" fill="#223341"/>
+<path d="M951 164v117 M951 334v83" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="944" y="281" width="14" height="53" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
+<text x="969" y="313.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">RＬ</text>
+<circle cx="951" cy="164" r="4" fill="#223341"/>
+<circle cx="951" cy="417" r="4" fill="#223341"/>
+<text x="939" y="143" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="22" fill="#066b6c" text-anchor="start">Uₒ</text>
+<path d="M927 211v44" fill="none" stroke="#066b6c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="927,263 921,251 933,251" fill="#066b6c"/>
+<text x="903" y="242" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="19" fill="#066b6c" text-anchor="start">Iₒ</text>
+<path d="M535 417v10 M519 427h32 M524 433h22 M530 439h10" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="481" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#066b6c" text-anchor="start">满载估算</text>
+<text x="150" y="481" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="20" fill="#223341" text-anchor="start">U₁ ≈ 24 V，Uₒ = 9 V，Iₒ = 1 A</text>
+<text x="36" y="518" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#a94422" text-anchor="start">耐压校核</text>
+<text x="150" y="518" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="20" fill="#223341" text-anchor="start">U₁ 峰值约 28.3 V，最大管压降约 19.3 V</text></svg>
