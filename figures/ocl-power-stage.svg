@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="740" viewBox="0 0 860 740" role="img" aria-label="OCL 功率放大电路，题图 8.5"><rect width="860" height="740" fill="#fff"/><path d="M155 60H680 M155 700H680 M155 60V77 M155 118V203 M155 256V287 M155 309V342 M155 364V562 M155 614V700" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65 148H310 M350 60V106 M350 190V274 M350 230H500 M350 320V438 M155 480H310 M350 522V591 M350 552H500 M350 639V700" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 60V188 M540 272V293 M540 336V365 M540 365V510 M540 594V611 M540 654V700 M350 365H736V448" fill="none" stroke="#08645e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M736 510V541 M717 541H755 M724 548H748 M731 555H741" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="147" y="77" width="16" height="41" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="147" y="203" width="16" height="53" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="147" y="562" width="16" height="52" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="342" y="274" width="16" height="46" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="342" y="591" width="16" height="48" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="532" y="293" width="16" height="43" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="532" y="611" width="16" height="43" fill="white" stroke="#172935" stroke-width="3"/>
+<rect x="728" y="448" width="16" height="62" fill="white" stroke="#172935" stroke-width="3"/>
+<path d="M155 172H207V230H168" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 230l14 -7v14Z" fill="#172935"/>
+<path d="M143 287h24l-12 19Z" fill="#172935"/>
+<path d="M143 308h24" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143 342h24l-12 19Z" fill="#172935"/>
+<path d="M143 363h24" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 124v48" fill="none" stroke="#172935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 135l40 -29 M310 161l40 29" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M345 186l-15 -4 6 -9Z" fill="#172935"/>
+<text x="360" y="154" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">VT2</text>
+<path d="M500 206v48" fill="none" stroke="#172935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 217l40 -29 M500 243l40 29" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 268l-15 -4 6 -9Z" fill="#172935"/>
+<text x="550" y="236" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">VT4</text>
+<path d="M310 456v48" fill="none" stroke="#172935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 467l40 -29 M310 493l40 29" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316 463l8 -14 6 9Z" fill="#172935"/>
+<text x="360" y="486" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">VT1</text>
+<path d="M500 528v48" fill="none" stroke="#172935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 539l40 -29 M500 565l40 29" fill="none" stroke="#172935" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 590l-15 -4 6 -9Z" fill="#172935"/>
+<text x="550" y="558" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">VT3</text>
+<circle cx="155" cy="148" r="5" fill="#172935"/>
+<circle cx="155" cy="172" r="5" fill="#172935"/>
+<circle cx="155" cy="480" r="5" fill="#172935"/>
+<circle cx="350" cy="60" r="5" fill="#172935"/>
+<circle cx="350" cy="230" r="5" fill="#172935"/>
+<circle cx="350" cy="552" r="5" fill="#172935"/>
+<circle cx="350" cy="700" r="5" fill="#172935"/>
+<circle cx="540" cy="60" r="5" fill="#172935"/>
+<circle cx="540" cy="700" r="5" fill="#172935"/>
+<circle cx="350" cy="365" r="5" fill="#08645e"/>
+<circle cx="540" cy="365" r="5" fill="#08645e"/>
+<text x="131" y="106" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#172935">9.1 kΩ</text>
+<text x="132" y="236" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#172935">R</text>
+<text x="130" y="308" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#172935">VD1</text>
+<text x="130" y="363" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#172935">VD2</text>
+<text x="132" y="597" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#172935">15 kΩ</text>
+<text x="47" y="139" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">uᵢ</text>
+<text x="370" y="303" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">R₂  220 Ω</text>
+<text x="370" y="628" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">R₁  220 Ω</text>
+<text x="565" y="324" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">R₄  0.5 Ω</text>
+<text x="565" y="644" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">R₃  0.5 Ω</text>
+<text x="755" y="486" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">R<tspan baseline-shift="sub" font-size="14">L</tspan>  8 Ω</text>
+<text x="610" y="354" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#08645e">uₒ</text>
+<text x="694" y="67" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">+15 V</text>
+<text x="694" y="707" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#172935">−15 V</text></svg>
