@@ -3,6 +3,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, 
 import { dirname, join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { loadContributionCalendar } from './blog-visual/github-contributions.mjs';
+import defaultAnalyticsRoutes from './membership/analytics-routes.mjs';
 
 const themeRevision = 'ab978f122de0d552f7302f6ccf88489402263c6a';
 const live = 'https://mizuki-jp28i3ybw-guaima007s-projects.vercel.app';
@@ -146,22 +147,43 @@ write('src/data/devices.ts','import type {DeviceItem} from "@/types/devicesConfi
 const devices='src/config/devicesConfig.ts', dc=read(devices);
 write(devices,dc.replace(/categories: \[[\s\S]*?\n\t\],/,'categories: '+JSON.stringify(categories.map(([label,key])=>({label,key})))+','));
 
+const analyticsConfig = process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG;
+const candidate = analyticsConfig ? JSON.parse(analyticsConfig).analytics : undefined;
+let analyticsRoutes = defaultAnalyticsRoutes;
+if (candidate) {
+  const { scriptSrc, viewEndpoint } = candidate;
+  const scriptPath = /^\/(?:[\w-]+\/)+script\.js$/;
+  const viewPath = /^\/(?:[\w-]+\/)+view$/;
+  if (typeof scriptSrc !== 'string' || !scriptPath.test(scriptSrc) ||
+      typeof viewEndpoint !== 'string' || !viewPath.test(viewEndpoint)) {
+    throw Error('Invalid Vercel Analytics endpoint configuration');
+  }
+  analyticsRoutes = { scriptSrc, viewEndpoint };
+  writeFileSync('membership/analytics-routes.mjs',
+    'export default ' + JSON.stringify(analyticsRoutes) + ';\n');
+}
+console.log('Vercel Analytics script and view routes:', analyticsRoutes.scriptSrc, analyticsRoutes.viewEndpoint);
 const blogAnalytics = String.raw`
-<script is:inline>
-  window.va = window.va || function (...args) {
-    (window.vaq = window.vaq || []).push(args);
-  };
-  window.va('beforeSend', event => {
-    const url = new URL(event.url, window.location.origin);
-    if (event.type !== 'pageview' || !/^\/(?:blog|posts|archive)(?:\/|$)/.test(url.pathname)) {
-      return null;
-    }
-    url.search = '';
-    url.hash = '';
-    return { ...event, url: url.href };
-  });
-</script>
-<script is:inline defer src="/_vercel/insights/script.js"></script>`;
+<script is:inline type="application/json" data-blog-analytics>${JSON.stringify(analyticsRoutes)}</script>
+<script>
+  import { inject } from '@vercel/analytics';
+
+  const config = document.querySelector('script[data-blog-analytics]');
+  if (config?.textContent) {
+    inject({
+      ...JSON.parse(config.textContent),
+      beforeSend(event) {
+        const url = new URL(event.url, window.location.origin);
+        if (event.type !== 'pageview' || !/^\/(?:blog|posts|archive)(?:\/|$)/.test(url.pathname)) {
+          return null;
+        }
+        url.search = '';
+        url.hash = '';
+        return { ...event, url: url.href };
+      },
+    });
+  }
+</script>`;
 edit('src/layouts/Layout.astro', '</head>', blogAnalytics + '\n</head>');
 
 const originalPage='src/pages/[...page].astro', blogPage='src/pages/blog/[...page].astro';
@@ -254,6 +276,9 @@ required.push(...figures.map(filename => join(figureDirectory, filename)));
 for(const file of required)if(!existsSync(join(dist,file)))throw Error('Missing published route: '+file);
 if(existsSync(join(dist,'politics'))||existsSync(join(dist,'assets/politics')))throw Error('Politics route unexpectedly restored');
 const blogIndex = read('dist/blog/index.html');
+if (!blogIndex.includes('data-blog-analytics') || !blogIndex.includes(analyticsRoutes.scriptSrc)) {
+  throw Error('Missing blog analytics configuration in the built HTML');
+}
 
 const blogPagePath = page => page === 1 ? '/blog/' : '/blog/' + page + '/';
 const jumpButton = html => html.match(/<button\b[^>]*\bdata-static-page-jump\b[^>]*>/)?.[0] ?? '';

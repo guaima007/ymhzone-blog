@@ -1,4 +1,5 @@
 import { authPage, authPath, authReturn } from './auth-page.mjs';
+import analyticsRoutes from './analytics-routes.mjs';
 
 const blogOrigin = 'https://www.ymhzone.xyz';
 const mathOrigin = 'https://880.ymhzone.xyz';
@@ -30,8 +31,8 @@ export function authorizeRequest({ app, authenticate, forward, sessionScript, au
     }
     // These routes serve Vercel Analytics and carry no member content.
     if (app === 'blog' && (
-      (url.pathname === '/_vercel/insights/script.js' && ['GET', 'HEAD'].includes(request.method)) ||
-      (url.pathname === '/_vercel/insights/view' && request.method === 'POST')
+      (url.pathname === analyticsRoutes.scriptSrc && ['GET', 'HEAD'].includes(request.method)) ||
+      (url.pathname === analyticsRoutes.viewEndpoint && request.method === 'POST')
     )) {
       return forward(new Headers());
     }

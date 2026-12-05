@@ -4,6 +4,7 @@
   "dependencies": {
     "@clerk/backend": "3.31.0",
     "@clerk/localizations": "4.28.0",
+    "@vercel/analytics": "2.0.1",
     "@vercel/functions": "3.11.4"
   },
   "scripts": {
