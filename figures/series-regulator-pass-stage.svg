@@ -25,14 +25,14 @@
 <text x="306" y="345.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₆</text>
 <text x="312" y="229" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">VD₁</text>
 <circle cx="288" cy="164" r="4" fill="#223341"/>
-<path d="M390 164v33 M390 232v13l-18 16 M369 250v43 M369 272h-81 M372 282l18 15v46h122" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390 164v33 M390 232v13l-21 19 M369 250v43 M369 272h-81 M369 279l21 18v46h122" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="374,257 385,253 380,264" fill="#223341"/>
 <rect x="383" y="197" width="14" height="35" rx="2" fill="#fff" stroke="#223341" stroke-width="2.6"/>
 <text x="408" y="220.5" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">R₅</text>
 <circle cx="390" cy="164" r="4" fill="#223341"/>
 <circle cx="288" cy="272" r="4" fill="#223341"/>
 <text x="400" y="279" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" font-size="18" fill="#223341" text-anchor="start">VT₂</text>
-<path d="M495 164l26 24 M510 191h49 M548 188l27 -24h400 M535 191v152" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 164l29 27 M510 191h49 M545 191l30 -27h400 M535 191v152" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="572,166 564,181 558,174" fill="#223341"/>
 <circle cx="535" cy="343" r="4" fill="#223341"/>
 <path d="M512 343h23" fill="none" stroke="#223341" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
