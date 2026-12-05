@@ -151,14 +151,22 @@ const analyticsConfig = process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG;
 const candidate = analyticsConfig ? JSON.parse(analyticsConfig).analytics : undefined;
 let analyticsRoutes = defaultAnalyticsRoutes;
 if (candidate) {
-  const { scriptSrc, viewEndpoint } = candidate;
-  const scriptPath = /^\/(?:[\w-]+\/)+script\.js$/;
-  const viewPath = /^\/(?:[\w-]+\/)+view$/;
-  if (typeof scriptSrc !== 'string' || !scriptPath.test(scriptSrc) ||
-      typeof viewEndpoint !== 'string' || !viewPath.test(viewEndpoint)) {
-    throw Error('Invalid Vercel Analytics endpoint configuration');
-  }
-  analyticsRoutes = { scriptSrc, viewEndpoint };
+  const route = (value, fallback) => {
+    if (value === undefined) return fallback;
+    if (typeof value !== 'string') throw Error('Invalid Vercel Analytics route');
+    const url = new URL(value, domain + '/');
+    const allowedPath = /^\/(?:[\w.-]+\/)*[\w.-]+\/?$/;
+    const protectedPath = /^\/(?:828|blog|posts|archive|assets|__membership|sign-in|sign-up)(?:\/|$)/i;
+    if (url.origin !== domain || !allowedPath.test(url.pathname) || protectedPath.test(url.pathname) ||
+        url.username || url.password || url.search || url.hash) {
+      throw Error('Invalid Vercel Analytics route');
+    }
+    return url.pathname;
+  };
+  analyticsRoutes = {
+    scriptSrc: route(candidate.scriptSrc, defaultAnalyticsRoutes.scriptSrc),
+    viewEndpoint: route(candidate.viewEndpoint, defaultAnalyticsRoutes.viewEndpoint),
+  };
   writeFileSync('membership/analytics-routes.mjs',
     'export default ' + JSON.stringify(analyticsRoutes) + ';\n');
 }
