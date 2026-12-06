@@ -12,7 +12,13 @@ lang: zh-CN
 
 **第二问**　在图示文氏电桥振荡电路中，场效应管 VT、电阻 $R_4$、二极管 VD 和电容 $C_1$ 各起什么作用？
 
+![文氏电桥振荡器完整原题电路，含 RC 选频网络、运放、负反馈及场效应管稳幅支路。](/images/posts/circuit-diagrams/wien-fet-full.svg)
+
+**图 1　原题完整电路。** 上方串联 RC 与同相端对地的并联 RC 组成选频网络。沿输出端向下，可找到控制 VT 栅极电压的检波支路。
+
 ![稳幅支路局部图：输出经 R₄、VD 向 C₁ 充电，R₅ 与 C₁ 并联，滑动端接 VT 栅极。](/images/posts/circuit-diagrams/wien-fet-detector.svg)
+
+**图 2　稳幅支路局部放大。**
 
 ## 卷面写法
 
