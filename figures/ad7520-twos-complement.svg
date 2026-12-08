@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 510" role="img" aria-label="AD7520 双极性输出电路完整接线"><style>.w{fill:none;stroke:#18313d;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}text{font:18px sans-serif;fill:#18313d}.small{font-size:16px}.title{font-size:28px;font-weight:bold}</style><rect width="990" height="510" fill="#fff"/><rect x="190" y="219" width="482" height="177" rx="4" fill="#f1f6f6" stroke="#18313d" stroke-width="2.5"/>
+<text x="410" y="300" class="title" text-anchor="middle">AD7520</text>
+<text x="202" y="258" class="label" text-anchor="start">VREF</text>
+<text x="653" y="251" class="label" text-anchor="end">RF</text>
+<text x="653" y="310" class="label" text-anchor="end">Iout1</text>
+<text x="653" y="357" class="label" text-anchor="end">Iout2</text>
+<text x="615" y="386" class="label" text-anchor="middle">GND</text>
+<text x="420" y="247" class="label" text-anchor="middle">VDD</text>
+<path d="M420 219V186" class="w"/>
+<text x="420" y="178" class="label" text-anchor="middle">+10 V</text>
+<path d="M53 252H190 M119 252V110H158" class="w"/>
+<text x="96" y="279" class="label" text-anchor="middle">−8 V</text>
+<circle cx="119" cy="252" r="3.5" fill="#18313d"/>
+<path d="M158 110h8l4 -7 6 14 6 -14 6 14 6 -14 6 14 4 -7h18" class="w"/>
+<path d="M228 110H290 M260 110V43H300" class="w"/>
+<path d="M300 43h8l4 -7 6 14 6 -14 6 14 6 -14 6 14 4 -7h24" class="w"/>
+<path d="M376 43H394V127H366" class="w"/>
+<circle cx="260" cy="110" r="3.5" fill="#18313d"/>
+<path d="M290 91l0 72 76 -36z" class="w"/>
+<text x="302" y="115" class="label" text-anchor="middle">−</text>
+<text x="302" y="150" class="label" text-anchor="middle">+</text>
+<text x="324" y="134" class="label" text-anchor="middle">A₂</text>
+<path d="M290 146H264V159" class="w"/>
+<path d="M264 159v8m-12 0h24m-19 5h14m-10 5h6" class="w"/>
+<text x="189" y="96" class="label" text-anchor="middle">10 kΩ</text>
+<text x="339" y="31" class="label" text-anchor="middle">10 kΩ</text>
+<circle cx="394" cy="127" r="3.5" fill="#18313d"/>
+<text x="409" y="113" class="label" text-anchor="middle">VB</text>
+<path d="M394 127H464" class="w"/>
+<path d="M464 127h8l4 -7 6 14 6 -14 6 14 6 -14 6 14 4 -7h28" class="w"/>
+<text x="505" y="112" class="label" text-anchor="middle">20 kΩ</text>
+<path d="M544 127H761V304" class="w"/>
+<text x="777" y="207" class="label" text-anchor="start">Iʙ</text>
+<path d="M778 222v26m-5 -7 5 7 5 -7" class="w"/>
+<path d="M797 286l0 72 76 -36z" class="w"/>
+<text x="810" y="311" class="label" text-anchor="middle">−</text>
+<text x="810" y="349" class="label" text-anchor="middle">+</text>
+<text x="831" y="330" class="label" text-anchor="middle">A₁</text>
+<path d="M672 304H797 M672 354H761V340H797 M761 354V414 M615 396V412H761 M672 245H901V322 M873 322H962" class="w"/>
+<circle cx="761" cy="304" r="3.5" fill="#18313d"/>
+<circle cx="761" cy="354" r="3.5" fill="#18313d"/>
+<circle cx="761" cy="412" r="3.5" fill="#18313d"/>
+<circle cx="901" cy="322" r="3.5" fill="#18313d"/>
+<path d="M761 415v8m-12 0h24m-19 5h14m-10 5h6" class="w"/>
+<text x="940" y="309" class="label" text-anchor="middle">Vo</text>
+<text x="220" y="383" class="label" text-anchor="middle">d₉</text>
+<path d="M220 396v15" class="w"/>
+<text x="258" y="383" class="label" text-anchor="middle">d₈</text>
+<path d="M258 396v37" class="w"/>
+<text x="258" y="458" class="small" text-anchor="middle">b₈</text>
+<text x="296" y="383" class="label" text-anchor="middle">d₇</text>
+<path d="M296 396v37" class="w"/>
+<text x="296" y="458" class="small" text-anchor="middle">b₇</text>
+<text x="334" y="383" class="label" text-anchor="middle">d₆</text>
+<path d="M334 396v37" class="w"/>
+<text x="334" y="458" class="small" text-anchor="middle">b₆</text>
+<text x="372" y="383" class="label" text-anchor="middle">d₅</text>
+<path d="M372 396v37" class="w"/>
+<text x="372" y="458" class="small" text-anchor="middle">b₅</text>
+<text x="410" y="383" class="label" text-anchor="middle">d₄</text>
+<path d="M410 396v37" class="w"/>
+<text x="410" y="458" class="small" text-anchor="middle">b₄</text>
+<text x="448" y="383" class="label" text-anchor="middle">d₃</text>
+<path d="M448 396v37" class="w"/>
+<text x="448" y="458" class="small" text-anchor="middle">b₃</text>
+<text x="486" y="383" class="label" text-anchor="middle">d₂</text>
+<path d="M486 396v37" class="w"/>
+<text x="486" y="458" class="small" text-anchor="middle">b₂</text>
+<text x="524" y="383" class="label" text-anchor="middle">d₁</text>
+<path d="M524 396v37" class="w"/>
+<text x="524" y="458" class="small" text-anchor="middle">b₁</text>
+<text x="562" y="383" class="label" text-anchor="middle">d₀</text>
+<path d="M562 396v37" class="w"/>
+<text x="562" y="458" class="small" text-anchor="middle">b₀</text>
+<circle cx="220" cy="416" r="5" fill="white" stroke="#18313d" stroke-width="2.5"/>
+<path d="M220 421l-12 22h24z M220 443V469" class="w"/>
+<text x="220" y="491" class="small" text-anchor="middle">b₉（符号位）</text>
+<text x="421" y="491" class="small" text-anchor="middle">外部低九位直接输入</text></svg>
