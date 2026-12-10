@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360">
+<rect width="840" height="360" fill="#fff"/>
+<g stroke="#243a45" stroke-width="2.6" fill="none" stroke-linejoin="round">
+<path d="M215 47L310 87L215 127Z M215 192L310 232L215 272Z"/>
+<path d="M155 45V68H215 M142 45H168 M142 106H215 M310 87H650V158 M650 87H765"/>
+<path d="M55 215H95 M143 215H215 M175 215V163H213 M259 163H340V232 M310 232H605 M215 250H184V281 M172 281H196 M176 286H192 M181 291H187 M520 295H605"/>
+<rect x="95" y="209" width="48" height="12"/><rect x="213" y="157" width="46" height="12"/>
+<rect x="605" y="158" width="90" height="167" rx="5"/><path d="M695 252H790"/>
+</g>
+<g fill="#243a45"><circle cx="175" cy="215" r="4"/><circle cx="340" cy="232" r="4"/><circle cx="650" cy="87" r="4"/></g>
+<g font-family="Arial, sans-serif" font-size="21" fill="#192f39">
+<text x="124" y="32">0 V</text><text x="101" y="112">Vᵢ</text><text x="224" y="78">+</text><text x="224" y="112">−</text><text x="256" y="94">A</text>
+<text x="22" y="221">Vᵢ</text><text x="108" y="198">R</text><text x="228" y="147">R</text><text x="224" y="222">−</text><text x="224" y="258">+</text><text x="256" y="240">A</text>
+<text x="471" y="220">−Vᵢ</text><text x="481" y="302">Vᵢ</text><text x="736" y="76">C</text><text x="642" y="187">S</text><text x="620" y="240">1</text><text x="620" y="303">0</text><text x="752" y="242">Vᵢ′</text>
+</g></svg>
