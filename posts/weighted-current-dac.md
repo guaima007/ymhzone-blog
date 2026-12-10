@@ -10,7 +10,7 @@ lang: zh-CN
 
 [数模电归档 · 数电 · 数模转换](/blog/circuits/#digital-to-analog)
 
-![第十题原图。A1 为反相放大器，A2 输出接梯形网络左端，四个开关把集电极接到 A3 求和端或地。](/images/posts/circuit-diagrams/weighted-current-dac-question.webp)
+![第十题原图。A1 为反相放大器，A2 输出接梯形网络左端，四个开关把集电极接到 A3 求和端或地。](/images/posts/circuit-diagrams/weighted-current-dac-question.svg)
 
 ## （1）多发射极晶体管起什么作用？
 

@@ -10,7 +10,7 @@ lang: zh-CN
 
 [数模电归档 · 模电 · 功率放大电路](/blog/circuits/#power-amplifiers)
 
-![NPN 三极管的电压与电流方向。IC 沿集电极流入，UCE 是集电极电压减去发射极电压。](/images/posts/circuit-diagrams/bjt-voltage-current.webp)
+![NPN 三极管的电压与电流方向。IC 沿集电极流入，UCE 是集电极电压减去发射极电压。](/images/posts/circuit-diagrams/bjt-voltage-current.svg)
 
 **集电极耗散功率用 $U_{CE}I_C$，其中电流取集电极电流。** 以 NPN 管为例，计入基极输入功率时，整管耗散还要加上 $U_{BE}I_B$。在基极功率相对小时，可用集电极耗散近似整管耗散。
 

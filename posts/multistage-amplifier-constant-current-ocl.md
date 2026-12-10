@@ -10,7 +10,7 @@ lang: zh-CN
 
 [数模电归档 · 模电 · 基本放大电路](/blog/circuits/#basic-amplifiers) · [功率放大电路](/blog/circuits/#power-amplifiers)
 
-![原题电路图。左侧 T1、T2 为差分对，T3 接在公共发射极支路，右侧 C 与 Rw 并接在 T5、T6 两基极之间。](/images/posts/circuit-diagrams/multistage-amplifier-question.webp)
+![原题电路图。左侧 T1、T2 为差分对，T3 接在公共发射极支路，右侧 C 与 Rw 并接在 T5、T6 两基极之间。](/images/posts/circuit-diagrams/multistage-amplifier-question.svg)
 
 **题图假设**　原图的 $T_6$ 疑似误绘为 NPN。以下按互补 OCL 射极跟随输出级分析。上管 $T_5$ 为 NPN，下管 $T_6$ 为 PNP，两管发射极相连作为输出，$T_6$ 的集电极接负电源。
 
@@ -35,7 +35,7 @@ $$
 - **$C$ 旁路交流。** 直流时 $C$ 开路，保留 $R_w$ 建立的静态偏置。题设信号频率下 $C$ 可视为短路，两基极的交流电压幅度相等、相位相同，即 $u_{b5,\mathrm{ac}}\approx u_{b6,\mathrm{ac}}$。
 - **$R_w$ 调至短路。** 基极间的静态偏置电压变为零，按乙类输出级分析。在过零附近，驱动电压的幅值不足以使任一发射结导通，两管均截止，负载电压在零附近出现一小段平坦区。
 
-![同一正弦驱动下的两种输出。甲乙类波形平滑过零，乙类波形在每次过零附近都有一段零输出。](/images/posts/circuit-diagrams/ocl-crossover-waveforms.webp)
+![同一正弦驱动下的两种输出。甲乙类波形平滑过零，乙类波形在每次过零附近都有一段零输出。](/images/posts/circuit-diagrams/ocl-crossover-waveforms.svg)
 
 *两图采用同一正弦驱动，$A$ 为驱动峰值。按定压降模型，乙类死区满足 $|u_b|<V_\gamma$，其中 $u_b$ 是两管共用的驱动电压，$V_\gamma$ 是两管等效导通压降的幅值。*
 

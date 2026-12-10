@@ -14,7 +14,7 @@ lang: zh-CN
 
 以 8 位反相求和型 DAC 为例，开关把各支路接至 $d_iV_{\mathrm{REF}}$，其中 $d_i\in\{0,1\}$。每组内部按位权从高到低接 $R,2R,4R,8R$。
 
-![8 位两级权电阻网络。低四位汇合到 A 点，经 8R 接至 B 点。高四位直接汇合到 B 点，B 点接反相求和运放输入。](/images/posts/circuit-diagrams/two-stage-dac-network.webp)
+![8 位两级权电阻网络。低四位汇合到 A 点，经 8R 接至 B 点。高四位直接汇合到 B 点，B 点接反相求和运放输入。](/images/posts/circuit-diagrams/two-stage-dac-network.svg)
 
 | 组别 | 接 $R$、$2R$、$4R$、$8R$ 的位 | 支路汇合点 |
 | --- | --- | --- |

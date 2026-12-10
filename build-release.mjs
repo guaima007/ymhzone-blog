@@ -325,6 +325,25 @@ if (blogIndex.includes('/blog/explore/') || existsSync(join(dist, 'blog/explore'
   throw Error('Removed Explore feature is still present');
 }
 const circuitsArchive = read('dist/blog/circuits/index.html');
+let circuitFigureCount = 0;
+let illustratedCircuitPosts = 0;
+const circuitImage = /!\[[^\r\n]*?\]\(\/images\/posts\/circuit-diagrams\/([^)\s]+)\)/g;
+for (const filename of readdirSync('posts').filter(name => name.endsWith('.md'))) {
+  const source = readFileSync(join('posts', filename), 'utf8');
+  const paths = [...source.matchAll(circuitImage)].map(([, name]) => '/' + figureDirectory + '/' + name);
+  if (paths.length === 0) continue;
+  const slug = filename.slice(0, -3);
+  const page = read(join('dist/posts', slug, 'index.html'));
+  for (const path of paths) {
+    if (!page.includes(path) || !existsSync(join(dist, path.slice(1)))) {
+      throw Error('Missing circuit figure in ' + slug + ': ' + path);
+    }
+  }
+  illustratedCircuitPosts++;
+  circuitFigureCount += paths.length;
+}
+console.log('Verified ' + circuitFigureCount + ' circuit figure references across ' + illustratedCircuitPosts + ' articles.');
+
 const cardDestinations = [...portal.matchAll(/<a class="field-card [^"]+" href="([^"]+)"/g)].map(([, href]) => href);
 const expectedDestinations = ['/828/', 'https://880.ymhzone.xyz/', '/blog/'];
 if (cardDestinations.length !== expectedDestinations.length ||
@@ -387,7 +406,7 @@ if (serialPage.includes('class="katex-error"') || (serialPage.match(/<table(?:\s
 }
 console.log('Verified 74194 chapter entry, figures, tables and equations.');
 const weightedCurrentPage = read('dist/posts/weighted-current-dac/index.html');
-for (const figure of ['weighted-current-dac-question.webp', 'weighted-current-dac-ladder.svg']) {
+for (const figure of ['weighted-current-dac-question.svg', 'weighted-current-dac-ladder.svg']) {
   if (!weightedCurrentPage.includes('/' + figureDirectory + '/' + figure)) {
     throw Error('Missing weighted-current DAC figure: ' + figure);
   }
@@ -397,7 +416,7 @@ if (!weightedCurrentPage.includes('class="katex-display"') || weightedCurrentPag
 }
 console.log('Verified weighted-current DAC chapter entry, figures and equations.');
 const multistagePage = read('dist/posts/multistage-amplifier-constant-current-ocl/index.html');
-for (const figure of ['multistage-amplifier-question.webp', 'ocl-crossover-waveforms.webp']) {
+for (const figure of ['multistage-amplifier-question.svg', 'ocl-crossover-waveforms.svg']) {
   if (!multistagePage.includes('/' + figureDirectory + '/' + figure)) {
     throw Error('Missing multistage amplifier figure: ' + figure);
   }
@@ -435,7 +454,7 @@ if (!opAmpPage.includes('/blog/circuits/#integrated-op-amps') ||
 }
 console.log('Verified op-amp answer, four rendered equations and circuit archive chapter links.');
 const dividerPage = read('dist/posts/' + dividerSlug + '/index.html');
-for (const marker of ['/blog/circuits/#sequential-logic', '<table', '74ls161-divider-connections.webp', 'mod4-divide-by-8.webp', '248', '496']) {
+for (const marker of ['/blog/circuits/#sequential-logic', '<table', '74ls161-divider-connections.svg', 'mod4-divide-by-8.svg', '248', '496']) {
   if (!dividerPage.includes(marker)) throw Error('Missing divider article content: ' + marker);
 }
 if (!read('dist/blog/index.html').includes('/blog/circuits/')) throw Error('Missing blog navigation to the circuit archive');

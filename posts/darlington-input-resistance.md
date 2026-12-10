@@ -12,7 +12,7 @@ lang: zh-CN
 
 ## 先找电流关系
 
-![达林顿接线图。T₁ 的发射极直接接到 T₂ 的基极，两管集电极并接。蓝色箭头分别标示前管和后管的基极电流。](/images/posts/circuit-diagrams/darlington-connections.webp)
+![达林顿接线图。T₁ 的发射极直接接到 T₂ 的基极，两管集电极并接。蓝色箭头分别标示前管和后管的基极电流。](/images/posts/circuit-diagrams/darlington-connections.svg)
 
 同型达林顿管中，$T_1$ 的发射极直接接 $T_2$ 的基极，两管集电极相连。两管工作在放大区，连接点无其他交流支路时，
 

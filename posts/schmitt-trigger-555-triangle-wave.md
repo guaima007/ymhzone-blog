@@ -14,7 +14,7 @@ lang: zh-CN
 
 反相施密特触发器有上阈值 $U_{T+}$ 和下阈值 $U_{T-}$。输入**上升越过上阈值**时输出变低，**下降越过下阈值**时输出变高。在两阈值之间，输出保持原状态。回差为 $\Delta U_T=U_{T+}-U_{T-}$。
 
-![三角波与输出方波的时序图。输入上升穿过 4 V 时输出变低，下降穿过 2 V 时输出变高。高电平和低电平各持续半个周期。](/images/posts/circuit-diagrams/schmitt-triangle-waveforms.webp)
+![三角波与输出方波的时序图。输入上升穿过 4 V 时输出变低，下降穿过 2 V 时输出变高。高电平和低电平各持续半个周期。](/images/posts/circuit-diagrams/schmitt-triangle-waveforms.svg)
 
 - **持续输出矩形波**需要 $U_{i,\max}>U_{T+}$ 且 $U_{i,\min}<U_{T-}$。
 - **输出占空比为 50%**时，若三角波上升和下降斜率的绝对值相等，还要使输入中点等于阈值中点，即 $U_{i,\max}+U_{i,\min}=U_{T+}+U_{T-}$。
@@ -25,7 +25,7 @@ lang: zh-CN
 
 将 **2、6 脚短接作为输入，3 脚取输出，4 脚接高电平**，即可构成反相施密特触发器。5 脚无外加控制电压时，$U_{T-}\approx V_{CC}/3$，$U_{T+}\approx2V_{CC}/3$。
 
-![555 施密特触发器接线图。2、6 脚接三角波，3 脚取输出，4、8 脚接电源正端，1 脚接地。](/images/posts/circuit-diagrams/555-schmitt-connections.webp)
+![555 施密特触发器接线图。2、6 脚接三角波，3 脚取输出，4、8 脚接电源正端，1 脚接地。](/images/posts/circuit-diagrams/555-schmitt-connections.svg)
 
 | 引脚 | 功能 |
 | --- | --- |
