@@ -367,7 +367,16 @@ if (decoderDisplays !== 4 || decoderMathError) {
     ', math error=' + (decoderMathError ?? 'none'));
 }
 console.log('Verified 74LS139 article, two schematics, two tables and four display equations.');
+const seqReview = read('dist/posts/seu828-sequential-logic-design/index.html');
+const seqTables = (seqReview.match(/<thead\b/g) ?? []).length;
+const seqMath = (seqReview.match(/class="katex-display"/g) ?? []).length;
+const seqFigures = new Set(seqReview.match(/seu828-seq-\d+\.svg/g) ?? []).size;
+if (seqTables < 13 || seqMath !== 13 || seqFigures !== 10 || seqReview.includes('class="katex-error"')) {
+  throw Error('828 review rendering failed ' + JSON.stringify({seqTables,seqMath,seqFigures}));
+}
+console.log('Verified 828 review', {seqTables,seqMath,seqFigures});
 const archivedPosts = [
+  ['sequential-logic', 'seu828-sequential-logic-design'],
   ['integrated-op-amps', 'op-amp-linear-nonlinear'],
   ['basic-amplifiers', 'darlington-input-resistance'],
   ['basic-amplifiers', 'common-emitter-resistor-bandwidth'],
