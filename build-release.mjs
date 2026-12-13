@@ -368,10 +368,16 @@ if (decoderDisplays !== 4 || decoderMathError) {
 }
 console.log('Verified 74LS139 article, two schematics, two tables and four display equations.');
 const seqReview = read('dist/posts/seu828-sequential-logic-design/index.html');
+for (let i = 1; i <= 8; i++) {
+  const name = 'seu828-wired-' + i + '.svg';
+  if (!seqReview.includes(name) || !read('dist/' + figureDirectory + '/' + name).includes('实心点表示相连')) {
+    throw Error('Missing complete 828 schematic: ' + name);
+  }
+}
 const seqTables = (seqReview.match(/<thead\b/g) ?? []).length;
 const seqMath = (seqReview.match(/class="katex-display"/g) ?? []).length;
-const seqFigures = new Set(seqReview.match(/seu828-seq-\d+\.svg/g) ?? []).size;
-if (seqTables < 13 || seqMath !== 13 || seqFigures !== 10 || seqReview.includes('class="katex-error"')) {
+const seqFigures = new Set(seqReview.match(/seu828-wired-\d+\.svg/g) ?? []).size;
+if (seqTables < 14 || seqMath !== 13 || seqFigures !== 8 || seqReview.includes('class="katex-error"')) {
   throw Error('828 review rendering failed ' + JSON.stringify({seqTables,seqMath,seqFigures}));
 }
 console.log('Verified 828 review', {seqTables,seqMath,seqFigures});
