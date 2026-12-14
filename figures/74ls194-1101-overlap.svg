@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="690" viewBox="0 0 1440 690" role="img"><title>74LS194 检测 1101，带重叠与不带重叠</title><rect width="1440" height="690" fill="white"/><g font-family="Times New Roman,SimSun,Songti SC,serif" fill="none" stroke="#111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0 0)"><text x="360" y="45" font-size="27" stroke="none" fill="#111" text-anchor="middle">（1）带重叠</text>
+<rect x="228" y="124" width="220" height="420" fill="white"/>
+<text x="337" y="160" font-size="26" stroke="none" fill="#111" text-anchor="middle">74LS194</text>
+<path fill="none" d="M391 124V91M380 91H402M280 544V567"/>
+<path fill="none" d="M266 567h28m-23 6h18m-13 6h8"/>
+<text x="409" y="99" font-size="21" stroke="none" fill="#111" text-anchor="start">+5 V</text>
+<text x="392" y="194" font-size="17" stroke="none" fill="#111" text-anchor="middle">16 · VCC</text>
+<text x="280" y="526" font-size="17" stroke="none" fill="#111" text-anchor="middle">GND · 8</text>
+<text x="249" y="213" font-size="18" stroke="none" fill="#111" text-anchor="start">SR · 2</text>
+<path fill="none" d="M109 207H228"/>
+<text x="249" y="248" font-size="18" stroke="none" fill="#111" text-anchor="start">A · 3</text>
+<path fill="none" d="M166 242H228"/>
+<text x="249" y="283" font-size="18" stroke="none" fill="#111" text-anchor="start">B · 4</text>
+<path fill="none" d="M166 277H228"/>
+<text x="249" y="318" font-size="18" stroke="none" fill="#111" text-anchor="start">C · 5</text>
+<path fill="none" d="M166 312H228"/>
+<text x="249" y="353" font-size="18" stroke="none" fill="#111" text-anchor="start">D · 6</text>
+<path fill="none" d="M166 347H228"/>
+<text x="249" y="388" font-size="18" stroke="none" fill="#111" text-anchor="start">SL · 7</text>
+<path fill="none" d="M166 382H228"/>
+<text x="249" y="423" font-size="18" stroke="none" fill="#111" text-anchor="start">S₀ · 9</text>
+<path fill="none" d="M109 417H228"/>
+<text x="249" y="458" font-size="18" stroke="none" fill="#111" text-anchor="start">CLR · 1</text>
+<path fill="none" d="M109 452H218"/>
+<text x="249" y="493" font-size="18" stroke="none" fill="#111" text-anchor="start">CP · 11</text>
+<path fill="none" d="M109 487H228"/>
+<circle cx="223" cy="452" r="5" fill="white"/>
+<path fill="none" d="M228 479l12 8 -12 8"/>
+<text x="92" y="214" font-size="24" stroke="none" fill="#111" text-anchor="end">x</text>
+<text x="92" y="424" font-size="22" stroke="none" fill="#111" text-anchor="end">1</text>
+<text x="92" y="459" font-size="19" stroke="none" fill="#111" text-anchor="end">复位</text>
+<text x="92" y="494" font-size="20" stroke="none" fill="#111" text-anchor="end">CLK</text>
+<path fill="none" d="M166 242V399"/>
+<circle cx="166" cy="277" r="3" fill="#111"/>
+<circle cx="166" cy="312" r="3" fill="#111"/>
+<circle cx="166" cy="347" r="3" fill="#111"/>
+<circle cx="166" cy="382" r="3" fill="#111"/>
+<path fill="none" d="M152 399h28m-23 6h18m-13 6h8"/>
+<text x="434" y="236" font-size="18" stroke="none" fill="#111" text-anchor="end">QD · 12</text>
+<path fill="none" d="M448 230H563"/>
+<text x="434" y="280" font-size="18" stroke="none" fill="#111" text-anchor="end">QC · 13</text>
+<path fill="none" d="M448 274H563"/>
+<text x="434" y="324" font-size="18" stroke="none" fill="#111" text-anchor="end">QB · 14</text>
+<path fill="none" d="M448 318H482M534 318H563"/>
+<rect x="482" y="302" width="42" height="32" fill="white"/>
+<text x="503" y="325" font-size="22" stroke="none" fill="#111" text-anchor="middle">1</text>
+<circle cx="529" cy="318" r="5" fill="white"/>
+<text x="434" y="368" font-size="18" stroke="none" fill="#111" text-anchor="end">QA · 15</text>
+<path fill="none" d="M448 362H563"/>
+<rect x="563" y="212" width="68" height="168" fill="white"/>
+<text x="597" y="303" font-size="22" stroke="none" fill="#111" text-anchor="middle">&amp;</text>
+<path fill="none" d="M631 296H677"/>
+<text x="692" y="303" font-size="22" stroke="none" fill="#111" text-anchor="middle">Z</text>
+<text x="383" y="526" font-size="19" stroke="none" fill="#111" text-anchor="middle">S₁ · 10</text>
+<path fill="none" d="M383 544V567"/>
+<path fill="none" d="M369 567h28m-23 6h18m-13 6h8"/>
+<text x="360" y="652" font-size="20" stroke="none" fill="#111" text-anchor="middle">S₁S₀ = 01，每个上升沿右移一位</text>
+</g><g transform="translate(720 0)"><text x="360" y="45" font-size="27" stroke="none" fill="#111" text-anchor="middle">（2）不带重叠</text>
+<rect x="228" y="124" width="220" height="420" fill="white"/>
+<text x="337" y="160" font-size="26" stroke="none" fill="#111" text-anchor="middle">74LS194</text>
+<path fill="none" d="M391 124V91M380 91H402M280 544V567"/>
+<path fill="none" d="M266 567h28m-23 6h18m-13 6h8"/>
+<text x="409" y="99" font-size="21" stroke="none" fill="#111" text-anchor="start">+5 V</text>
+<text x="392" y="194" font-size="17" stroke="none" fill="#111" text-anchor="middle">16 · VCC</text>
+<text x="280" y="526" font-size="17" stroke="none" fill="#111" text-anchor="middle">GND · 8</text>
+<text x="249" y="213" font-size="18" stroke="none" fill="#111" text-anchor="start">SR · 2</text>
+<path fill="none" d="M109 207H228"/>
+<text x="249" y="248" font-size="18" stroke="none" fill="#111" text-anchor="start">A · 3</text>
+<path fill="none" d="M166 242H228"/>
+<text x="249" y="283" font-size="18" stroke="none" fill="#111" text-anchor="start">B · 4</text>
+<path fill="none" d="M166 277H228"/>
+<text x="249" y="318" font-size="18" stroke="none" fill="#111" text-anchor="start">C · 5</text>
+<path fill="none" d="M166 312H228"/>
+<text x="249" y="353" font-size="18" stroke="none" fill="#111" text-anchor="start">D · 6</text>
+<path fill="none" d="M166 347H228"/>
+<text x="249" y="388" font-size="18" stroke="none" fill="#111" text-anchor="start">SL · 7</text>
+<path fill="none" d="M166 382H228"/>
+<text x="249" y="423" font-size="18" stroke="none" fill="#111" text-anchor="start">S₀ · 9</text>
+<path fill="none" d="M109 417H228"/>
+<text x="249" y="458" font-size="18" stroke="none" fill="#111" text-anchor="start">CLR · 1</text>
+<path fill="none" d="M109 452H218"/>
+<text x="249" y="493" font-size="18" stroke="none" fill="#111" text-anchor="start">CP · 11</text>
+<path fill="none" d="M109 487H228"/>
+<circle cx="223" cy="452" r="5" fill="white"/>
+<path fill="none" d="M228 479l12 8 -12 8"/>
+<text x="92" y="214" font-size="24" stroke="none" fill="#111" text-anchor="end">x</text>
+<text x="92" y="424" font-size="22" stroke="none" fill="#111" text-anchor="end">1</text>
+<text x="92" y="459" font-size="19" stroke="none" fill="#111" text-anchor="end">复位</text>
+<text x="92" y="494" font-size="20" stroke="none" fill="#111" text-anchor="end">CLK</text>
+<path fill="none" d="M166 207V242M166 277V399"/>
+<circle cx="166" cy="207" r="3" fill="#111"/>
+<circle cx="166" cy="312" r="3" fill="#111"/>
+<circle cx="166" cy="347" r="3" fill="#111"/>
+<circle cx="166" cy="382" r="3" fill="#111"/>
+<path fill="none" d="M152 399h28m-23 6h18m-13 6h8"/>
+<text x="434" y="236" font-size="18" stroke="none" fill="#111" text-anchor="end">QD · 12</text>
+<path fill="none" d="M448 230H563"/>
+<text x="434" y="280" font-size="18" stroke="none" fill="#111" text-anchor="end">QC · 13</text>
+<path fill="none" d="M448 274H563"/>
+<text x="434" y="324" font-size="18" stroke="none" fill="#111" text-anchor="end">QB · 14</text>
+<path fill="none" d="M448 318H482M534 318H563"/>
+<rect x="482" y="302" width="42" height="32" fill="white"/>
+<text x="503" y="325" font-size="22" stroke="none" fill="#111" text-anchor="middle">1</text>
+<circle cx="529" cy="318" r="5" fill="white"/>
+<text x="434" y="368" font-size="18" stroke="none" fill="#111" text-anchor="end">QA · 15</text>
+<path fill="none" d="M448 362H563"/>
+<rect x="563" y="212" width="68" height="168" fill="white"/>
+<text x="597" y="303" font-size="22" stroke="none" fill="#111" text-anchor="middle">&amp;</text>
+<path fill="none" d="M631 296H677"/>
+<text x="692" y="303" font-size="22" stroke="none" fill="#111" text-anchor="middle">Z</text>
+<text x="383" y="526" font-size="19" stroke="none" fill="#111" text-anchor="middle">S₁ · 10</text>
+<path fill="none" d="M650 296V594H383V544"/>
+<circle cx="650" cy="296" r="3" fill="#111"/>
+<text x="360" y="652" font-size="20" stroke="none" fill="#111" text-anchor="middle">Z = 1 时，下一个上升沿装入 x000（ABCD）</text>
+</g></g></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="535" viewBox="0 0 940 535" role="img"><title>文氏电桥振荡器与双向稳压管稳幅电路</title><rect width="940" height="535" fill="white"/><g font-family="Times New Roman,SimSun,Songti SC,serif" fill="none" stroke="#111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" d="M412 180v110l104 -55Z"/>
+<text x="428" y="216" font-size="24" stroke="none" fill="#111" text-anchor="middle">+</text>
+<text x="428" y="267" font-size="24" stroke="none" fill="#111" text-anchor="middle">−</text>
+<text x="457" y="241" font-size="22" stroke="none" fill="#111" text-anchor="middle">A</text>
+<path fill="none" d="M516 235H865M412 210H95V255M95 268V351H257V261M257 210V219M74 255H116M74 268H116M183 351V369M183 210V88H248M328 88H404M419 88H593V235M404 66V110M419 66V110"/>
+<rect x="248" y="78" width="80" height="20" fill="white"/>
+<rect x="247" y="219" width="20" height="42" fill="white"/>
+<path fill="none" d="M169 369h28m-23 6h18m-13 6h8"/>
+<circle cx="257" cy="210" r="3" fill="#111"/>
+<circle cx="183" cy="210" r="3" fill="#111"/>
+<circle cx="183" cy="351" r="3" fill="#111"/>
+<circle cx="593" cy="235" r="3" fill="#111"/>
+<circle cx="754" cy="235" r="3" fill="#111"/>
+<circle cx="593" cy="394" r="3" fill="#111"/>
+<circle cx="374" cy="394" r="3" fill="#111"/>
+<path fill="none" d="M412 260H374V432M374 482V505M374 394H434M516 394H754V348M593 235V274M593 330V394M516 394V359H475V375"/>
+<path fill="#111" d="M469 374h12l-6 10Z"/>
+<rect x="434" y="384" width="82" height="20" fill="white"/>
+<rect x="364" y="432" width="20" height="50" fill="white"/>
+<rect x="583" y="274" width="20" height="56" fill="white"/>
+<path fill="none" d="M360 505h28m-23 6h18m-13 6h8"/>
+<circle cx="870" cy="235" r="5" fill="white"/>
+<path fill="none" d="M754 235V277M738 277H770L754 299ZM738 305V299H770V293M754 299V326M738 332V326H770V320M738 348H770L754 326Z"/>
+<text x="288" y="61" font-size="22" stroke="none" fill="#111" text-anchor="middle">R</text>
+<text x="288" y="131" font-size="22" stroke="none" fill="#111" text-anchor="middle">10 kΩ</text>
+<text x="412" y="48" font-size="22" stroke="none" fill="#111" text-anchor="middle">C</text>
+<text x="464" y="135" font-size="22" stroke="none" fill="#111" text-anchor="middle">0.01 μF</text>
+<text x="54" y="269" font-size="22" stroke="none" fill="#111" text-anchor="middle">C</text>
+<text x="289" y="249" font-size="22" stroke="none" fill="#111" text-anchor="middle">R</text>
+<text x="872" y="209" font-size="26" stroke="none" fill="#111" text-anchor="middle">vₒ</text>
+<text x="632" y="310" font-size="22" stroke="none" fill="#111" text-anchor="middle">R₂</text>
+<text x="715" y="317" font-size="22" stroke="none" fill="#111" text-anchor="middle">D<tspan dy="4.4" font-size="15.4">Z</tspan><tspan dy="-4.4">​</tspan></text>
+<text x="852" y="320" font-size="22" stroke="none" fill="#111" text-anchor="middle">±V<tspan dy="4.4" font-size="15.4">Z</tspan><tspan dy="-4.4">​</tspan> = ±6 V</text>
+<text x="475" y="440" font-size="22" stroke="none" fill="#111" text-anchor="middle">R<tspan dy="4.4" font-size="15.4">P</tspan><tspan dy="-4.4">​</tspan></text>
+<text x="319" y="449" font-size="22" stroke="none" fill="#111" text-anchor="middle">R₁</text>
+<text x="309" y="480" font-size="22" stroke="none" fill="#111" text-anchor="middle">5.1 kΩ</text>
+</g></svg>

@@ -37,7 +37,7 @@ $$
 D_{\mathrm{SR}}=\overline{Q_1\oplus Q_3},\qquad Z=Q_3.
 $$
 
-![74194 接线图：X 接时钟，Q₁、Q₃ 接同或门并反馈至 SR，Q₃ 同时接 Z。](/images/posts/circuit-diagrams/74194-six-clock-waveform-wiring.svg)
+![74194 接线图：X 接时钟，Q₁、Q₃ 接同或门并反馈至 SR，Q₃ 同时接 Z。S₁ 接装载控制 M，S₀ 接 1。](/images/posts/circuit-diagrams/74194-six-clock-waveform-wiring.svg)
 
 **装载与运行。** 并行端 $ABCD=0101$，清零端保持高电平。先令 $S_1S_0=11$，用一个上升沿装入 0101。随后切换到 $S_1S_0=01$ 右移，题图的第一个上升沿就是切换后的第一个移位沿。
 

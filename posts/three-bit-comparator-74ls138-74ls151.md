@@ -12,9 +12,9 @@ lang: zh-CN
 
 **第七题第（二）问（题意）**　比较两个三位无符号数 $A=A_2A_1A_0$ 和 $B=B_2B_1B_0$，分别输出 $F(A>B)$、$F(A=B)$ 和 $F(A<B)$，条件成立时输出 1。
 
-[![第七题第二问完整门级接线图。一片 74LS138 对 A 译码，三片 74LS151 以 B 选址，上、下两条门链分别判断大于和小于，中间支路反相后判断相等。](/images/posts/circuit-diagrams/q7-three-bit-comparator.webp)](/images/posts/circuit-diagrams/q7-three-bit-comparator.webp)
+[![第七题第二问完整门级接线图。一片 74LS138 对 A 译码，三片 74LS151 以 B 选址，上、下两条门链分别判断大于和小于，中间支路反相后判断相等。](/images/posts/circuit-diagrams/q7-three-bit-comparator.svg)](/images/posts/circuit-diagrams/q7-three-bit-comparator.svg)
 
-点图可看原尺寸，也可在 [Figma 中放大查看全部引脚和连线](https://www.figma.com/design/ujne95xDRzoZAJ2X3zIAg2?node-id=7-2)。
+点击上图可放大查看全部引脚和连线。
 
 ## 先找唯一的 0，再看 B 选哪一路
 
@@ -32,7 +32,7 @@ lang: zh-CN
 | $F(A=B)$ | $\overline{N_3}$ | 唯一的 0 恰在第 3 路 |
 | $F(A<B)$ | $N_3N_4N_5N_6N_7$ | 唯一的 0 落在第 0～2 路 |
 
-**阶梯形接法用到了前一级的结果。** 上路的 $D_3$ 已表示 $A>3$，再和 $N_4$ 相与，就多排除了 $A=4$，得到 $D_4$ 所需的 $A>4$。下路从 $N_7$ 开始，沿相反方向逐级相与。图中每一级都把与门展开成了“与非门接非门”，卷面上可直接用一个与门表示。
+**阶梯形接法用到了前一级的结果。** 上路的 $D_3$ 已表示 $A>3$，再和 $N_4$ 相与，就多排除了 $A=4$，得到 $D_4$ 所需的 $A>4$。下路从 $N_7$ 开始，沿相反方向逐级相与。图中每级用一个与门。若要求用与非门实现，再把每一级展开为与非门后接一个反相器。
 
 ## 卷面写法
 

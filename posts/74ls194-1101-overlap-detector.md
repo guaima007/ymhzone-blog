@@ -16,9 +16,9 @@ lang: zh-CN
 
 （2）试用移位寄存器74LS194设计“1101”序列检测器（不带重叠）
 
-[![两问完整接线图。左图为带重叠检测器；右图为不带重叠检测器，x 同时接右移串行端和并行 A 端，Z 反馈至 S1。](/images/posts/circuit-diagrams/74ls194-1101-overlap.webp)](/images/posts/circuit-diagrams/74ls194-1101-overlap.webp)
+[![两问完整接线图。左图为带重叠检测器；右图为不带重叠检测器，x 同时接右移串行端和并行 A 端，Z 反馈至 S1。](/images/posts/circuit-diagrams/74ls194-1101-overlap.svg)](/images/posts/circuit-diagrams/74ls194-1101-overlap.svg)
 
-左、右两图的芯片引脚位置相同。看右图时，沿红线从输出 $Z$ 找到 $S_1$，再沿绿色输入线找到并行 A 端，这两处连接决定检出后的下一拍如何工作。[在 Figma 中放大接线图](https://www.figma.com/design/tyep00GnXnScM2Zx84SwL6?node-id=1-2)
+左、右两图的芯片引脚位置相同。看右图时，从输出 $Z$ 沿下方反馈线找到 $S_1$，再从输入 $x$ 的分支找到并行 A 端，这两处连接决定检出后的下一拍如何工作。点击上图可查看完整接线。
 
 ## 第（1）问　带重叠
 
