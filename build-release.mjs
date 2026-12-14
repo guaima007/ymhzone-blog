@@ -382,6 +382,7 @@ if (seqTables < 14 || seqMath !== 13 || seqFigures !== 8 || seqReview.includes('
 }
 console.log('Verified 828 review', {seqTables,seqMath,seqFigures});
 const archivedPosts = [
+  ['sequential-logic', 'seu828-msi-sequential-analysis'],
   ['sequential-logic', 'seu828-sequential-logic-design'],
   ['integrated-op-amps', 'op-amp-linear-nonlinear'],
   ['basic-amplifiers', 'darlington-input-resistance'],
@@ -468,6 +469,19 @@ if (!opAmpPage.includes('/blog/circuits/#integrated-op-amps') ||
   throw Error('Op-amp article is missing its chapter link, answer or four rendered display equations');
 }
 console.log('Verified op-amp answer, four rendered equations and circuit archive chapter links.');
+const msiPage = read('dist/posts/seu828-msi-sequential-analysis/index.html');
+const msiDisplays = (msiPage.match(/class="katex-display"/g) ?? []).length;
+const msiTables = (msiPage.match(/<thead\b/g) ?? []).length;
+if (msiDisplays !== 12 || msiTables !== 12 || msiPage.includes('katex-error')) {
+  throw Error('MSI math or tables: ' + JSON.stringify({msiDisplays, msiTables}));
+}
+for (const id of ['msi-index','msi-end', ...Array.from({length:10}, (_, i) => 'msi'+String(i+1).padStart(2,'0'))]) {
+  if (!msiPage.includes('id="'+id+'"') || !msiPage.includes('href="#'+id+'"')) throw Error('MSI anchor '+id);
+  if (id.startsWith('msi-')) continue;
+  const file = figureDirectory + '/seu828-msi-' + id.slice(-2) + '.svg';
+  if (!msiPage.includes('src="/'+file+'"') || !read('dist/'+file).includes('原题电路')) throw Error('MSI image '+id);
+}
+console.log('Verified MSI 10 figures, 12 anchors, 12 displays, 12 tables and sequential logic archive.');
 const dividerPage = read('dist/posts/' + dividerSlug + '/index.html');
 for (const marker of ['/blog/circuits/#sequential-logic', '<table', '74ls161-divider-connections.svg', 'mod4-divide-by-8.svg', '248', '496']) {
   if (!dividerPage.includes(marker)) throw Error('Missing divider article content: ' + marker);
