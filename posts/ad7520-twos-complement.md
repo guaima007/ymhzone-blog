@@ -18,9 +18,11 @@ AD7520 接成图示 10 位二进制 D/A 转换电路，参考电压为 $-8\,\mat
 2. 若输入为 1000000000，求 $V_o$。
 3. 若输入二进制补码，写出最大正数和绝对值最大负数的输入码，并求对应的 $V_o$。
 
-[![据原题重绘的完整电路。外部符号位经反相器接 d₉，其余位直通；A₂ 的输出经 20 kΩ 接入 A₁ 的反相求和点。](/images/posts/circuit-diagrams/ad7520-twos-complement.svg)](/images/posts/circuit-diagrams/ad7520-twos-complement.svg)
+[![AD7520 卷面电路图。外部符号位经反相器接 d₉，其余位直通；A₂ 的输出经 20 kΩ 接入 A₁ 的反相求和点。](/images/posts/circuit-diagrams/ad7520-twos-complement.svg)](/images/posts/circuit-diagrams/ad7520-twos-complement.svg)
 
-用 $b_9,\ldots,b_0$ 标记外部输入，$d_9,\ldots,d_0$ 表示芯片引脚。从左下角沿线读，只有符号位经过反相器，故 $d_9=1-b_9$，其余 $d_i=b_i$。
+用 $b_9,\ldots,b_0$ 标记外部输入，$d_9,\ldots,d_0$ 表示芯片引脚。从左侧自上而下看，只有最高位 $b_9$ 经过非门，故 $d_9=1-b_9$，其余 $d_i=b_i$。
+
+**画图时注意交叉处。** 从 $A_2$ 输出端经过 $20\,\mathrm{k\Omega}$ 电阻向下画线，跨过 $R_F$ 反馈线时画弧，不相连。到 $I_{\rm OUT1}$ 与 $A_1$ 反相端之间的求和点时，画实心点表示相连。
 
 ## （1）用芯片引脚码表示输出电压
 
