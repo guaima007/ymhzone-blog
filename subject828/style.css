@@ -14,7 +14,7 @@ a{text-decoration:none}
 a,button{transition:color .2s,background-color .2s,text-decoration-color .25s;text-underline-offset:5px;text-decoration:underline transparent}
 a:hover,button:not(:disabled):hover{text-decoration-color:currentColor}
 :focus-visible{outline:3px solid #ab7e24;outline-offset:4px}
-.top,.brand,nav,.paper-head,.qhead,.filters,.summary,footer,#topic,.options label,.qhead label,.eyebrow{display:flex;align-items:center}
+.top,.brand,nav,.paper-head,.qhead,.filters,.summary,footer,.topics button,.options label,.qhead label,.eyebrow{display:flex;align-items:center}
 .top,.qhead,.summary,footer{justify-content:space-between}
 .top{min-height:76px}
 .brand{gap:12px;font:700 23px var(--serif);letter-spacing:.035em}
@@ -36,9 +36,9 @@ em{font:normal 1.23em/1 Georgia,serif;color:var(--gold);letter-spacing:-.04em;ma
 .filters{gap:24px;flex-wrap:wrap}
 .filters label{font-size:14px;color:var(--soft)}
 select{color:var(--ink);font-weight:600;border:0;border-bottom:1px solid #889e91;background:transparent;border-radius:0;padding:6px 18px 7px 4px;margin-left:12px}
-#topic{gap:9px;padding:8px 16px;border:1px solid #aac1b5;border-radius:4px;font-weight:600}
-#topic[aria-pressed=true],#topic:hover:enabled{background:#e3ede4;border-color:var(--green);text-decoration:none}
-#topic[aria-pressed=true]:after{content:"×";font-size:18px;line-height:1}
+.topics button{gap:9px;padding:8px 16px;border:1px solid #aac1b5;border-radius:4px;font-weight:600}
+.topics button[aria-pressed=true],.topics button:hover:enabled{background:#e3ede4;border-color:var(--green);text-decoration:none}
+.topics button[aria-pressed=true]:after{content:"×";font-size:18px;line-height:1}
 .paper-head{gap:14px;margin-top:32px}
 h2{font-size:30px}
 #paper-total{font-size:14px;color:var(--soft)}
@@ -57,7 +57,7 @@ input{accent-color:var(--green);width:17px;height:17px;margin:0;flex-shrink:0}
 .preview{padding:0 12px 16px;font-size:14px}
 .preview canvas,.preview textarea{display:block;width:100%;height:auto}
 .preview textarea{border:1px solid var(--line);background:white;resize:vertical;min-height:76px;padding:10px;cursor:text}
-.preview label,details{display:block;margin-top:14px}
+.preview label,.preview details{display:block;margin-top:14px}
 .empty{padding:32px 8px;color:var(--soft)}
 aside{position:sticky;top:22px}
 .tools{border-top:3px solid var(--green);background:#fffefa;padding:24px 26px;border-bottom:1px solid var(--line)}
@@ -83,11 +83,23 @@ footer{font-size:12px;border-top:1px solid var(--line);padding:20px 0 35px;color
  #download{grid-area:1 / 2 / 3 / 3;font-size:14px;padding:8px 12px}#download span{margin:0}
  .options,output{grid-column:1/-1}.options{display:flex;flex-wrap:wrap;gap:4px 18px;padding:12px 0 0;margin-top:8px}.options label{font-size:13px;gap:6px}.options label+label{margin:0}
  small{margin:2px 0 0;width:100%;font-size:12px}#saved{margin:6px 0 0}
- .filters{gap:12px;justify-content:space-between}select{margin-left:4px;padding-right:2px}#topic{gap:5px;padding:7px 9px}
+ .filters{gap:12px;justify-content:space-between}select{margin-left:4px;padding-right:2px}.topics button{gap:5px;padding:7px 9px}
  .paper-head{margin-top:22px;gap:9px}h2{font-size:23px}.qhead{padding:0 6px;gap:5px}.qhead label{font-size:14px;gap:8px}
  .preview{padding-inline:0}.qhead button{font-size:13px}.qhead button:after{margin-left:4px}
 }
-@media(max-width:365px){#topic svg,.brand img{display:none}.tools{padding:12px 8px}.summary{gap:6px}.qhead label{font-size:13px}}
+@media(max-width:365px){.topics button svg,.brand img{display:none}.tools{padding:12px 8px}.summary{gap:6px}.qhead label{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .preview figure{max-width:395px;margin:18px auto;text-align:center;font-size:13px;color:var(--soft)}
 .preview figcaption{margin-top:6px}
+
+.topics{display:flex;gap:10px;flex-wrap:wrap}
+.qhead .topic-title{display:grid;gap:2px}
+.topic-title small{margin:0;font-weight:400;color:var(--soft)}
+#rom-guide{padding:10px 14px;margin:0 0 16px;border-left:2px solid #b59442;background:#f1f0e7;font-size:14px}
+#rom-guide summary{font-weight:600;color:var(--green)}
+#rom-guide ol{padding-left:22px;margin:8px 0}
+#rom-guide li+li{margin-top:7px}
+@media(max-width:550px){
+ .topics{width:100%}.topics button{justify-content:center;flex:1;padding-inline:3px}
+ .qhead .topic-title small{font-size:12px}
+}

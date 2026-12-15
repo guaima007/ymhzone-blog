@@ -287,6 +287,14 @@ for (const [year,num,page] of [[2005,4,11],[2006,10,18],[2007,10,22],[2010,8,33]
   if(!catalog.some(row=>row.year===year && row.num===num && row.q[0][0]===page)) throw Error('828 catalog mismatch: '+year);
 }
 console.log('Verified 828 timer workbook and 7 source pages');
+if (!read('dist/828/index.html').includes('ROM 存储器')) throw Error('Missing ROM topic');
+for (const [year,num,...pages] of [[2017,9,62],[2018,10,67],[2019,10,71,72],[2022,10,89],[2023,9,94]]) {
+  const row=catalog.find(q=>q.year===year && q.num===num);
+  if (row?.q.map(c=>c[0]).join()!==pages.join() || !read('dist/828/app.js').includes(year+'-'+num)) {
+    throw Error('ROM topic mismatch: '+year);
+  }
+}
+console.log('Verified ROM workbook: four questions plus one decoder exercise');
 required.push('fonts/portal/sora.woff', 'fonts/portal/space-mono.woff');
 required.push(...figures.map(filename => join(figureDirectory, filename)));
 for(const file of required)if(!existsSync(join(dist,file)))throw Error('Missing published route: '+file);

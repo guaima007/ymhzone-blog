@@ -26,13 +26,24 @@
       <section class="paper" aria-labelledby="paper-title">
         <div class="filters">
           <label>试卷年份<select id="year" disabled></select></label>
-          <button id="topic" disabled aria-pressed="false"><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><path d="M1 14h4V4h8v10h8V4h4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>555 定时器</button>
+          <div class="topics" role="group" aria-label="跨年专题">
+            <button id="topic" disabled aria-pressed="false"><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><path d="M1 14h4V4h8v10h8V4h4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>555 定时器</button>
+            <button id="rom" disabled aria-pressed="false"><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true"><path d="M5 2h12v14H5zM1 5h4m-4 4h4m-4 4h4m12-8h4m-4 4h4m-4 4h4M9 6h4v6H9z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>ROM 存储器</button>
+          </div>
         </div>
         <div class="paper-head">
           <h2 id="paper-title">正在读取试卷…</h2>
           <span id="paper-total"></span><button id="all" disabled>全选本卷</button>
         </div>
         <p class="muted" id="sourceNote"></p>
+        <details id="rom-guide" hidden>
+          <summary>考前速记 · 容量、查表与时序设计</summary>
+          <ol>
+            <li><strong>算容量</strong>　n 根地址线选出 2<sup>n</sup> 个字，m 根数据线对应每字 m 位。参与查表的控制信号也要计入地址位。</li>
+            <li><strong>读波形</strong>　按时钟列出地址变化，再逐行查出数据字。先看清每位为 1 时开关接向哪里，再计算输出电压。</li>
+            <li><strong>写存储表</strong>　把控制量、输入和现态分配给地址位，把次态和输出分配给数据位。检查未用状态能否回到有效循环，并核对片选和输出使能的有效电平。</li>
+          </ol>
+        </details>
         <div id="questions"></div>
       </section>
       <aside aria-label="导出设置">

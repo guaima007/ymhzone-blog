@@ -70,7 +70,7 @@ export async function cropImage([number,top,bottom,left=80,span=1170]) {
   return crop;
 }
 
-export async function exportPdf(items, {title, answers, single, notes, itemName, onProgress}) {
+export async function exportPdf(items, {title, labels, answers, single, notes, itemName, onProgress}) {
   const canvas = document.createElement('canvas');
   const resolution = 3;
   canvas.width = pageWidth*resolution;
@@ -119,11 +119,13 @@ export async function exportPdf(items, {title, answers, single, notes, itemName,
     if(!jpeg) throw Error('PDF 页面生成失败');
     pages.push(jpeg);
   }
+  function subtitle(row) { return labels?.get(row.year+'-'+row.num); }
   function heading(continued=false) {
     const row=items[index], nums=[...new Set(row.q.map(c=>c[0]))];
     label(pad(index+1),margin,y+16,20,green,serif,true);
     label('/  '+pad(items.length),margin+30,y+15,10,muted,serif);
     label(itemName(row)+(continued?'（续）':''),margin+68,y+15,14,green,sans,true);
+    if (subtitle(row)) label(subtitle(row),margin+217,y+14,9,muted);
     label('原卷第 '+nums.join('、')+' 页',right,y+14,9,muted,sans,false,'right');
     y+=28;
   }
@@ -181,7 +183,7 @@ export async function exportPdf(items, {title, answers, single, notes, itemName,
     index=i;
     const full=item.q.reduce((s,[,a,b])=>s+(b-a)*width/1170,0);
     if(i && (single || y+42+full>bottom)){await flush();start();}
-    bookmarks.push({caption:itemName(item),page:pages.length});
+    bookmarks.push({caption:[itemName(item),subtitle(item)].filter(Boolean).join('  ·  '),page:pages.length});
     heading();
     await draw(item.q);
     if(title==='555 定时器' && item.year===2026 && item.num===1) {
