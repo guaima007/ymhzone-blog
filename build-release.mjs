@@ -255,11 +255,11 @@ async function keepAsset(path) {
 }
 // The blog banner still uses these existing images. The portal has its own local sources.
 await Promise.all(['/assets/portal/gojo-mobile.webp', '/assets/portal/gojo.webp'].map(keepAsset));
-const examPaths=['index.html','app.js','style.css','export-pdf.js','catalog.json','seal.svg','hall.svg'].map(name=>'/828/'+name);
-const examIndex=(await retrieve('/828/')).toString('utf8');
-if(examIndex.includes('打开本机原卷')||!examIndex.includes('专业课错题本'))throw Error('Expected online 828');
-write('public/828/index.html',examIndex);
-await Promise.all(examPaths.filter(p=>!p.endsWith('index.html')).map(keepAsset));
+// Ship the workbook UI from this repo. Only the existing scans, catalog and SEU artwork come from the original deployment.
+for (const name of ['index.html','app.js','export-pdf.js','style.css']) {
+  write('public/828/'+name, readFileSync('subject828/'+name));
+}
+await Promise.all(['catalog.json','seal.svg','hall.svg'].map(name=>keepAsset('/828/'+name)));
 const catalog=JSON.parse(read('public/828/catalog.json'));
 const media=[...new Set(catalog.flatMap(row=>[...row.q,...(row.a||[])].map(crop=>crop[0])))];
 if(catalog.length!==222||media.length!==107)throw Error('Incomplete 828 catalog');
@@ -279,6 +279,14 @@ for (const file of ['portal.css', 'portal-line-field.js']) {
   write('dist/' + file, readFileSync(join('portal', file)));
 }
 const required=['blog/index.html','blog/circuits/index.html','archive/index.html','about/index.html','friends/index.html','devices/index.html','rss.xml','828/index.html','828/media/095.webp',...readdirSync(join(theme,'src/content/posts')).filter(n=>n.endsWith('.md')).map(n=>'posts/'+n.slice(0,-3)+'/index.html')];
+required.push(...['style.css','app.js','export-pdf.js','seal.svg','hall.svg','catalog.json'].map(f=>'828/'+f));
+if (!read('dist/828/index.html').includes('555 定时器') ||
+    !read('dist/828/app.js').includes('2026-1') ||
+    !read('dist/828/export-pdf.js').includes('作答区')) throw Error('Missing 828 timer workbook');
+for (const [year,num,page] of [[2005,4,11],[2006,10,18],[2007,10,22],[2010,8,33],[2013,10,47],[2015,5,53],[2026,1,95]]) {
+  if(!catalog.some(row=>row.year===year && row.num===num && row.q[0][0]===page)) throw Error('828 catalog mismatch: '+year);
+}
+console.log('Verified 828 timer workbook and 7 source pages');
 required.push('fonts/portal/sora.woff', 'fonts/portal/space-mono.woff');
 required.push(...figures.map(filename => join(figureDirectory, filename)));
 for(const file of required)if(!existsSync(join(dist,file)))throw Error('Missing published route: '+file);

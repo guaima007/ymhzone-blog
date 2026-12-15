@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103f34">
+  <title>东南大学 828 专业课错题本 · YMHZ</title>
+  <link rel="stylesheet" href="/828/style.css">
+  <script type="module" src="/828/app.js"></script>
+</head>
+<body>
+  <header class="wrap top">
+    <a href="/" class="brand"><img src="/828/seal.svg" width="44" height="44" alt="东南大学校徽">YMHZ <span>备考手记</span></a>
+    <nav><a href="/">网站导航</a><a href="/blog/circuits/">数模电归档 ↗</a></nav>
+  </header>
+  <main>
+    <div class="cover">
+      <div class="wrap mast">
+        <div class="eyebrow">东南大学 <i></i> 电子技术基础</div>
+        <h1><em>828</em> 专业课错题本</h1>
+        <p>按年份或专题选题，保留原卷电路图，导出 A4 练习册。</p>
+        <span class="motto">止于至善</span>
+      </div>
+    </div>
+    <div class="wrap workspace">
+      <section class="paper" aria-labelledby="paper-title">
+        <div class="filters">
+          <label>试卷年份<select id="year" disabled></select></label>
+          <button id="topic" disabled aria-pressed="false"><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><path d="M1 14h4V4h8v10h8V4h4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>555 定时器</button>
+        </div>
+        <div class="paper-head">
+          <h2 id="paper-title">正在读取试卷…</h2>
+          <span id="paper-total"></span><button id="all" disabled>全选本卷</button>
+        </div>
+        <p class="muted" id="sourceNote"></p>
+        <div id="questions"></div>
+      </section>
+      <aside aria-label="导出设置">
+        <div class="tools">
+          <div class="eyebrow" id="scope">我的错题</div>
+          <div class="summary"><span><b id="count">0</b> 题已选</span><button id="review" disabled>查看已选</button></div>
+          <div class="options">
+            <label><input type="checkbox" id="draft" checked>每题另起一页</label>
+            <label><input type="checkbox" id="answers">附上已有解析</label>
+            <small id="answerHint">仅 2026 年试卷附解析</small>
+          </div>
+          <button id="download" disabled>导出 PDF <span aria-hidden="true">↓</span></button>
+          <output id="status" aria-live="polite"></output>
+        </div>
+        <p class="muted" id="saved">选题与笔记保存在当前浏览器。</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap"><span>YMHZ　/　东南大学 828</span><a href="https://www.seu.edu.cn/xh/">校徽来源 · 东南大学</a></footer>
+</body>
+</html>
